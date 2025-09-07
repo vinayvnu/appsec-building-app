@@ -1,10 +1,10 @@
 networks:
   security-net: {}
-  default:
-    ipam:
-      config:
-        - subnet: 172.16.0.0/23
-          ip_range: 172.16.0.0/24
+  # default:
+  #   ipam:
+  #     config:
+  #       - subnet: 172.16.0.0/23
+  #         ip_range: 172.16.0.0/24
 
 services:
   keycloak:
@@ -22,4 +22,4 @@ services:
       - start-dev
       - --import-realm
       - --health-enabled=true
-      - --spi-truststore-file-hostname-verification-policy=ANY # This parameter specifies the policy for verifying the hostname when establishing SSL/TLS connections using the truststore file
+      - --spi-truststore-file-hostname-verification-policy=ANY
